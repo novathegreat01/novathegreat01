@@ -45,5 +45,8 @@ My name is **Idehen Jefferson (NOVA THE GREAT)** and I am a **Full Stack Develop
 - Freelance projects
 - Startup collaborations (remote)
 
+![Matrix SVG](https://raw.githubusercontent.com/rodrigograca31/rodrigograca31/master/matrix.svg)
+
+
 ---
 <p align="center"><i> From <a href="https://github.com/novathegreat01">novathegreat01</a></i></p>
