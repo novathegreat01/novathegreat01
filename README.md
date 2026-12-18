@@ -10,7 +10,7 @@
 
 ### About Me
 
-My name is Idehen Jefferson (NOVA THE GREAT) and I am a Full Stack Developer focused on building fast, responsive web applications. I pair modern React and Tailwind CSS interfaces with resilient REST APIs in Node.js/Express, backed by databases like MongoDB. From database architecture to live cloud deployment, I care most about shipping clean, dependable software that solves real problems.
+My name is **Idehen Jefferson (NOVA THE GREAT)** and I am a **Full Stack Developer** focused on building fast, responsive web applications. I pair modern React and Tailwind CSS interfaces with resilient REST APIs in Node.js/Express, backed by databases like MongoDB. From database architecture to live cloud deployment, I care most about shipping clean, dependable software that solves real problems.
  
  &nbsp;I'm currently learning **Data analysis**
 
@@ -44,12 +44,6 @@ My name is Idehen Jefferson (NOVA THE GREAT) and I am a Full Stack Developer foc
 ### Open To
 - Freelance projects
 - Startup collaborations (remote)
-
-### Connect With Me
-
-<p align="left">
-  <a href="https://linktr.ee/novathegreat01"><img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-</p>
 
 ---
 <p align="center"><i> From <a href="https://github.com/novathegreat01">novathegreat01</a></i></p>
