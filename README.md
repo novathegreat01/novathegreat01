@@ -5,12 +5,12 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=48&pause=1000&color=2f81f7&center=true&vCenter=true&width=1000&height=72&lines=Full%20stack%20developer;Passionate%20about%20fostering%20growth%20and%20innovation" alt="Typingheadlines" />
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=48&pause=1000&color=2f81f7&center=true&vCenter=true&width=1000&height=72&lines=Full%20stack%20developer;Passionate%20about%20fostering%20growth%20and%20innovation" alt="Typingheadlines"/>
 </p>
 
 ### About Me
 
-My name is **Idehen Jefferson (NOVA THE GREAT)** and I am a **Full Stack Developer** focused on building fast, responsive web applications. I pair modern React and Tailwind CSS interfaces with resilient REST APIs in Node.js/Express, backed by databases like MongoDB. From database architecture to live cloud deployment, I care most about shipping clean, dependable software that solves real problems.
+My name is **Idehen Jefferson (NOVA THE GREAT)** and I am a **Full Stack Developer** focused on building fast, responsive web applications. I pair modern React and Tailwind CSS interfaces with resilient REST APIs in Node.js/Express, backed by databases like MongoDB. From live deployment, I care most about shipping clean, dependable software that solves real problems.
  
  &nbsp;I'm currently learning **Data analysis**
 
@@ -29,7 +29,7 @@ My name is **Idehen Jefferson (NOVA THE GREAT)** and I am a **Full Stack Develop
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
 
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=yellow" alt="Express" />
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
 
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
