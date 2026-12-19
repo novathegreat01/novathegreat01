@@ -38,11 +38,14 @@ My name is **Idehen Jefferson (NOVA THE GREAT)** and I am a **Full Stack Develop
 
 ### What I Do
 - Build Responsive web applications
+- Build secure backend applications
 - Deploy ready applications
 - Improve UI and user experience 
 
 ### Open To
 - Freelance projects
+- Open source contribution
+- Internships
 - Startup collaborations (remote)
 
 ![Matrix SVG](https://raw.githubusercontent.com/rodrigograca31/rodrigograca31/master/matrix.svg)
