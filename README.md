@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=48&pause=1000&color=2f81f7&center=true&vCenter=true&width=1000&height=72&lines=Full%20stack%20developer;Passionate%20about%20fostering%20growth%20and%20innovation" alt="Typingheadlines"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=64&pause=1000&color=2f81f7&center=true&vCenter=true&width=1200&height=100&lines=Full%20stack%20developer;Passionate%20about%20fostering%20growth%20and%20innovation" alt="Typingheadlines"/>
 </p>
 
 ### About Me
