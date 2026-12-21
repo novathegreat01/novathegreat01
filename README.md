@@ -10,7 +10,7 @@
 
 ### About Me
 
-My name is **Idehen Jefferson (NOVA THE GREAT)** and I am a **Full Stack Developer** focused on building fast and responsive web applications. I pair modern **React** and **Tailwind CSS** to build interfaces with secure REST APIs in **Node.js/Express**, backed by databases like **MongoDB**. From live deployment, I care most about shipping clean, dependable software that solves real problems.
+My name is **Idehen Jefferson (NOVA THE GREAT)** and I am a **Full Stack Developer** focused on building fast and responsive web applications. I pair modern **React** and **Tailwind CSS** to build interfaces with secure REST APIs in **Node.js/Express**, backed by databases like **MongoDB** and **PostgreSQL**. I care most about shipping clean and easy to use software that solves real problems.
  
  &nbsp;I'm currently learning **Data analysis**
 
@@ -32,6 +32,8 @@ My name is **Idehen Jefferson (NOVA THE GREAT)** and I am a **Full Stack Develop
   <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
 
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
